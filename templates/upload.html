@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Upload Image</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <div>
+        <label for="image">Select Image:</label>
+        <input type="file" id="image" name="image" accept="image/*" required>
+    </div>
+    <div>
+        <label for="description">Description:</label>
+        <textarea id="description" name="description" rows="4" cols="50" required></textarea>
+    </div>
+    <div>
+        <button type="submit">Upload</button>
+    </div>
+</form>
+
+<br>
+<a href="/gallery">View Gallery</a> | <a href="/">Home</a>
+{% endblock %}
